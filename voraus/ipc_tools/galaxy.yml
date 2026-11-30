@@ -42,7 +42,7 @@ tags:
 # range specifiers can be set and are separated by ','
 dependencies:
   ansible.posix: '>=2.0,<3.0'
-  community.general: '>=14,<14.1'
+  community.general: '>=14,<14.2'
 
 # The URL of the originating SCM repository
 repository: https://github.com/vorausrobotik/voraus-ipc-tools-ansible/
