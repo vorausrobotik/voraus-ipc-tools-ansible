@@ -30,9 +30,9 @@ dependencies = [
     "importlib-metadata",
     # End template-managed dependencies
     # Add additional runtime dependencies below this line
-    "ansible==15.0.0",
-    "ansible-compat==26.11.0",
-    "ansible-dev-tools==26.11.0",
+    "ansible==15.1.0",
+    "ansible-compat==26.11.1",
+    "ansible-dev-tools==26.11.1",
 ]
 
 [tool.setuptools.packages.find]
@@ -60,7 +60,7 @@ lint = [
 test = [
     "voraus-ipc-tools-ansible[test-template]",
     # Add additional testing dependencies here
-    "molecule==26.11.0",
+    "molecule==26.12.0",
     "molecule-plugins[vagrant]==26.11.0",
     "pytest-testinfra==10.2.2",
 ]
@@ -80,33 +80,33 @@ build = [
 # template updates.                                       #
 ###########################################################
 
-tox = ["tox==4.67.16", "tox-uv~=1.28"]
+tox = ["tox==4.68.3", "tox-uv~=1.28"]
 lint-template = [
     "isort==9.0.2",
-    "black==26.10.1",
+    "black==26.12.0",
     "mypy==2.4.1",
-    "pylint==4.1.4",
+    "pylint==4.2.0",
     "pytest==9.2.0",
     "doc8==2.0.0",
     "types-docutils",
     "types-setuptools",
     "jinja2==3.1.6",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 test-template = [
     "pytest==9.2.0",
     "pytest-randomly==5.1.0",
     "pytest-cov==7.1.0",
-    "coverage[toml]==7.17.5",
+    "coverage[toml]==7.18.0",
 ]
 doc-template = [
     "sphinx==9.2.0",
     "sphinxawesome-theme==6.0.6",
     "sphinx-selective-exclude==1.0.3",
-    "sphinx-autodoc-typehints==3.17.7",
-    "pip-licenses==5.5.5",
+    "sphinx-autodoc-typehints==3.17.10",
+    "pip-licenses==6.0.2",
     "jinja2==3.1.6",
-    "snowballstemmer==3.1.1",
+    "snowballstemmer==3.2.1",
 ]
 
 build-template = ["build[virtualenv]==1.6.1"]
